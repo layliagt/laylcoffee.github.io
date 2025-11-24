@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffe Website</title>
+    <!-- Linking Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!---->
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+<header>
+    <nav class="navbar section-content">
+        <a href="#" class="nav-logo">
+            <h2 class="logo-text">
+                <span class="coffee-icon">☕</span> Coffee
+                <small class="tagline">Fresh & Premium</small>
+            </h2>
+        </a>
+
+        <ul class="nav-menu">
+            <button id="menu-close-button" class="fas fa-times"></button>
+            <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+            <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+            <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+</header>
+
+<main>
+<!-- Hero section -->
+<section class="hero-section">
+    <div class="section-content">
+
+        <div class="hero-details">
+            <div class="hero-text-box">
+                <h2 class="title" data-aos="fade-right">Best Coffee</h2>
+                <h3 class="subtitle" data-aos="fade-right" data-aos-delay="150">
+                    Bukan sekadar minuman, ini cerita rasamu!
+                </h3>
+                <p class="description" data-aos="fade-right" data-aos-delay="300">
+                    Selamat datang di surga kopi kami, tempat setiap biji menghadirkan karakter dan setiap cangkir memberi kesempurnaan..
+                </p>
+            </div>
+
+            <div class="buttons" data-aos="fade-up" data-aos-delay="450">
+                <a href="#" class="button order-now"><i class="fas fa-shopping-cart"></i> Pesan Sekarang </a>
+                <a href="#" class="button contact-us"><i class="fas fa-phone"></i> Hubungi Kami </a>
+            </div>
+        </div>
+
+        <div class="hero-image-wrapper floating-beans" data-aos="zoom-in" data-aos-delay="200">
+            <img src="images/coffee-hero-section.png" alt="Coffee" class="hero-image">
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- About section -->
+        <!-- Wave Atas -->
+<div class="wave-top"></div>
+
+<section class="about-section" id="about">
+    <div class="section-content">
+
+        <div class="about-image-wrapper" data-aos="fade-right">
+            <img src="images/about-image.jpg" alt="About" class="about-image">
+        </div>
+
+        <div class="about-details" data-aos="fade-left">
+
+            <p class="small-tag">— Since 2025 —</p>
+
+            <h2 class="section-title">About Us</h2>
+
+            <p class="text">
+                Bagi para penikmat kopi dan pencari suasana santai, kami hadir sebagai tempat terbaik untuk bersantai, berbicara, dan menikmati cita rasa yang memanjakan hari Anda.
+                Rasakan kehangatannya, hirup aromanya, dan biarkan setiap rasa bercerita tanpa kata.
+            </p>
+
+            <div class="social-link-list">
+                <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+
+            <div class="about-cta">
+                <a href="#" class="cta-btn">Kunjungi Toko Kami</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Wave Bawah -->
+<div class="wave-bottom"></div>
+
+
+        <!-- menu section -->
+        <section class="menu-section" id="menu">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="menu-subtitle text-center">Diracik dengan sempurna, khusus untuk Anda.</p>
+            <div class="section-content">
+                <ul class="menu-list">
+                    <li class="menu-item">
+                        <img src="images/hot-beverages.png" alt="Hot Beverages" class="menu-image" />
+                        <div class="menu-details">
+                        <h3 class="name">Hot Beverages</h3>
+                        <p class="text">Nikmati berbagai pilihan kopi panas yang membuat harimu terasa lebih hangat, segar, dan menyenangkan.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-2"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="fas fa-star animated-star delay-4"></i>
+                            <i class="far fa-star animated-star delay-5"></i> 
+                        </div>
+                    </div>
+                    </li>
+                    <li class="menu-item">
+                        <img src="images/cold-beverages.png" alt="Cold Beverages" class="menu-image">
+                        <div class="menu-details">
+                        <h3 class="name">Cold Beverages</h3>
+                        <p class="text">Kopi dingin yang creamy dan berbusa lembut untuk menyegarkan harimu.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-2"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="fas fa-star animated-star delay-4"></i>
+                            <i class="far fa-star animated-star delay-5"></i>
+                        </div>
+                    </div>
+                    </li>
+                    <li class="menu-item">
+                        <img src="images/refreshment.png" alt="Refreshment" class="menu-image">
+                        <div class="menu-details">
+                        <h3 class="name">Refreshment</h3>
+                        <p class="text">Minuman buah dingin yang menyegarkan harimu.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="fas fa-star animated-star delay-4"></i>
+                            <i class="far fa-star animated-star delay-5"></i>
+                        </div>
+                    </div>
+                    </li>
+                    <li class="menu-item">
+                        <img src="images/special-combo.png" alt="Special Combo" class="menu-image">
+                        <div class="menu-details">
+                        <h3 class="name">Special Combo</h3>
+                        <p class="text">Kombinasi hidangan dan minuman yang paling kamu favoritkan.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-2"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="far fa-star animated-star delay-5"></i> 
+                        </div>
+                    </div>
+                    </li>
+                    <li class="menu-item">
+                        <img src="images/desserts.png" alt="Dessert" class="menu-image">
+                        <div class="menu-details">
+                        <h3 class="name">Dessert</h3>
+                        <p class="text">Memanjakan lidah dan membawa Anda dalam perjalanan kuliner yang penuh cita rasa.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-2"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="fas fa-star animated-star delay-4"></i>
+                            <i class="far fa-star animated-star delay-5"></i>
+                        </div>
+                    </div>
+                    </li>
+                    <li class="menu-item">
+                        <img src="images/burger-frenchfries.png" alt="burger & french fries" class="menu-image">
+                        <div class="menu-details">
+                        <h3 class="name">Burger & French Fries</h3>
+                        <p class="text">Kudapan instan untuk rasa lapar kecilmu.</p>
+                        <p class="price">$4.99</p>
+                        <div class="star-rating">
+                            <i class="fas fa-star animated-star delay-1"></i>
+                            <i class="fas fa-star animated-star delay-2"></i>
+                            <i class="fas fa-star animated-star delay-3"></i>
+                            <i class="far fa-star animated-star delay-5"></i> 
+                        </div>
+                    </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Testimonials section -->
+        <section class="testimonials-section" id="testimonials">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="section-content">
+                <div class="slider-container swiper">
+                    <div class="slider-wrapper">
+                        <ul class="testimonials-list swiper-wrapper">
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-1.jpg" alt="User" class="user-image">
+                                <h3 class="name">Sarah Johnson</h3>
+                                <i class="feedback">"Suka banget dengan French Roast-nya. Rasanya seimbang dan kaya. Pasti pesan lagi!"</i>
+                                <div class="rating">
+                                    <i class="fas fa-star animated-star delay-1"></i>
+                                    <i class="fas fa-star animated-star delay-3"></i>
+                                    <i class="fas fa-star animated-star delay-4"></i>
+                                    <i class="far fa-star animated-star delay-5"></i> 
+                                </div>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-2.jpg" alt="User" class="user-image">
+                                <h3 class="name">James Wilson</h3>
+                                <i class="feedback">"Espresso blend-nya mantap! Rasanya halus tapi tetap bold. Pengirimannya juga cepat!"</i>
+                                <div class="rating">
+                                    <i class="fas fa-star animated-star delay-1"></i>
+                                    <i class="fas fa-star animated-star delay-2"></i>
+                                    <i class="fas fa-star animated-star delay-3"></i>
+                                    <i class="fas fa-star animated-star delay-4"></i>
+                                    <i class="far fa-star animated-star delay-5"></i> 
+                                </div>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-3.jpg" alt="User" class="user-image">
+                                <h3 class="name">Michael Brown</h3>
+                                <i class="feedback">"Beneran enak! Mocha-nya fresh dan aromanya kuat. Kirimannya juga cepat!"</i>
+                                <div class="rating">
+                                    <i class="fas fa-star animated-star delay-1"></i>
+                                    <i class="fas fa-star animated-star delay-2"></i>
+                                    <i class="fas fa-star animated-star delay-3"></i>
+                                    <i class="fas fa-star animated-star delay-4"></i>
+                                    <i class="far fa-star animated-star delay-5"></i> 
+                                </div>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-4.jpg" alt="User" class="user-image">
+                                <h3 class="name">Emely Harris</h3>
+                                <i class="feedback">"Kualitasnya luar biasa! Biji kopi segar dan pengiriman cepat. Sangat direkomendasikan."</i>
+                                <div class="rating">
+                                    <i class="fas fa-star animated-star delay-1"></i>
+                                    <i class="fas fa-star animated-star delay-2"></i>
+                                    <i class="fas fa-star animated-star delay-4"></i>
+                                    <i class="far fa-star animated-star delay-5"></i> 
+                                </div>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-5.jpg" alt="User" class="user-image">
+                                <h3 class="name">Anthony Thompson</h3>
+                                <i class="feedback">"Paling oke! Decaf-nya smooth, rasanya nendang, dan delivery cepat."</i>
+                                <div class="rating">
+                                    <i class="fas fa-star animated-star delay-1"></i>
+                                    <i class="fas fa-star animated-star delay-2"></i>
+                                    <i class="fas fa-star animated-star delay-3"></i>
+                                    <i class="fas fa-star animated-star delay-4"></i>
+                                    <i class="far fa-star animated-star delay-5"></i> 
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-slide-button swiper-button-prev"></div>
+                        <div class="swiper-slide-button swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section class="gallery-section" id="gallery">
+    <h2 class="section-title">GALLERY</h2>
+    <div class="section-content">
+        <ul class="gallery-list">
+            
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-1.jpg" alt="Hot Espresso Blend" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>Hot Espresso Blend</h4>
+                            <p class="price">Rp 35.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-2.jpg" alt="American Big Breakfast" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>American Big Breakfast</h4>
+                            <p class="price">Rp 65.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-3.jpg" alt="Strawberry Peach Smoothies" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>Strawberry Peach Smoothies</h4>
+                            <p class="price">Rp 40.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-4.jpg" alt="Simple Egg & Toast" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>Simple Egg & Toast</h4>
+                            <p class="price">Rp 45.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-5.jpg" alt="Masala Dosa" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>Authentic Masala Dosa</h4>
+                            <p class="price">Rp 50.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="gallery-item">
+                <div class="image-container">
+                    <img src="images/gallery-6.jpg" alt="Coffee with Pastry" class="gallery-image">
+                    <div class="info-overlay">
+                        <div class="menu-details">
+                            <h4>Coffee with Pastry</h4>
+                            <p class="price">Rp 60.000</p>
+                            <a href="#order-form" class="order-btn">Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+        <!-- Contact section -->
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="section-content">
+                <ul class="contact-info-list">
+                    <li class="contact-info">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                        <p>123 Campsite Avenue, Wilderness, CA 98765</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>info@coffeshopwebsite.com</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>(+62) 013-3175-8835</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-clock"></i>
+                        <p>Senin - Jumat: 9:00 AM - 5:00 PM</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-clock"></i>
+                        <p>Sabtu: 10:00 AM - 3:00 PM</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-clock"></i>
+                        <p>Minggu: Closed</p>
+                    </li>
+                    <li class="contact-info">
+                        <i class="fa-solid fa-globe"></i>
+                        <p>www.laylweb.com</p>
+                    </li>
+                </ul>
+
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Your name" class="form-input" required>
+                    <input type="email" placeholder="Your email" class="form-input" required>
+                    <textarea placeholder="Your message" class="form-input" required></textarea>
+                    <button class="submit-button">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer section -->
+        <footer class="footer-section">
+            <div class="section-content">
+                <p class="copyright-text">@ 2025 Coffe Shop</p>
+
+                <div class="social-link-list">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+
+                <p class="policy-text">
+                    <a href="#" class="policy-link">Privacy policy</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="policy-link">Refund policy</a>
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!--Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Linking custom script -->
+    <script src="script.js"></script>
+
+    <!---->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script> AOS.init({ duration: 1000, once: true }); </script>
+
+
+</body>
+</html>
